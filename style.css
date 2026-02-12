@@ -56,7 +56,6 @@ body {
     background-position: center;
     border-radius: 12px;
     gap: 1px;
-    padding-top: 180px;
 
     transform: scale(1.2);
     opacity: 0;
@@ -64,13 +63,20 @@ body {
 }
 
 .letter-window.open {
-    transform: scale(1);
+    transform: scale(0.8);
     opacity: 1;
 }
 
 h1 {
+    font-size: 60px;
+    margin-top: 270px;
+    margin-bottom: 70px;
+}
+
+h2 {
     font-size: 30px;
-    margin:0;
+    margin-left: 50px;
+    margin-right: 50px;
 }
 
 p {
